@@ -12,6 +12,6 @@ The project developed will be a prototype of a racing game, which has the follow
 
 **To compile and run the project please read README.md.**
 
-## **References**
+### ## **References**
 The codes were based on tutorials with changes made for the present project, the tutorials can be accessed through the link "http://www.opengl-tutorial.org/beginners-tutorials/".
 This project need some libs and tools. They are : cmake make g++ libx11-dev libxi-dev libgl1-mesa-dev libglu1-mesa-dev libxrandr-dev libxext-dev libxi-dev libglew-dev libglfw3 libglfw3-dev libglm-dev. They could be installed using sudo apt-get install ***** or su && yum install ******. 
