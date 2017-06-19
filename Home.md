@@ -1,7 +1,7 @@
 # **Welcome to the CG_UFSCar wiki!**
 This project is a basic application of the concepts learned in the computer graphics class of the Federal University of São Carlos - campus Sorocaba.
 
-**### Project Definition:**
+** Project Definition:**
 The project developed will be a prototype of a racing game, which has the following characteristics:
 * Objects loaded with files such as lane and car, both textured;
 * Use of simple textured objects to compose the scene; 
