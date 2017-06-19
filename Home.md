@@ -4,7 +4,7 @@ This project is a basic application of the concepts learned in the computer grap
 ### Project Definition:
 The project developed will be a prototype of a racing game, which has the following characteristics:
 * Objects loaded with files such as lane and car, both textured;
-* Use of simple textured objects to compose the scene; 
+* Use of simple textured objects to compose the scene, totalizing five objects in total; 
 * Wheel movement by the car object;
 * Interaction with keyboard to drive the car on the track, move forward, left and right;
 * Use of bézier curves when moving the car left or right;
