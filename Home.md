@@ -2,8 +2,9 @@ Welcome to the CG_UFSCar wiki!
 This project is a basic application of the concepts learned in the computer graphics class of the Federal University of São Carlos - campus Sorocaba.
 
 The project developed will be a prototype of a racing game, which has the following characteristics:
-Objects loaded with files such as lane and car, both textured; Wheel movement by the car object; 
+Objects loaded with files such as lane and car, both textured; Wheel movement by the car object;
 Interaction with keyboard to drive the car on the track, move forward, left and right;
+Use of bézier curves when moving the car left or right;
 2 cameras, one in third person first and another fixed seeing the scene from afar;
 
 To compile and run the project please read README.md.
